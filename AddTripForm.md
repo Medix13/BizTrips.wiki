@@ -1,3 +1,10 @@
+## Overview
+
+`AddTripForm` is a React component that provides a form for users to add new trips. It uses Formik for form state management and validation with Yup for schema validation. When a trip is successfully added, the new trip data is passed back to the parent component.
+
+### File Location
+
+The component is located in:
 
 ### Dependencies
 
